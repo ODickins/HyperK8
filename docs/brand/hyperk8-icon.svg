@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="78 38 124 124" width="512" height="512">
+<title>HyperK8</title>
+  <polygon points="140,46 187,73 187,127 140,154 93,127 93,73" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="12" stroke-linejoin="round"/>
+  <rect x="114" y="68" width="22" height="18" rx="3" fill="#14B8A6"/>
+  <rect x="144" y="68" width="22" height="18" rx="3" fill="#FFFFFF"/>
+  <rect x="114" y="92" width="22" height="18" rx="3" fill="#FFFFFF"/>
+  <rect x="144" y="92" width="22" height="18" rx="3" fill="#14B8A6"/>
+  <rect x="114" y="116" width="22" height="18" rx="3" fill="#9FB8D9"/>
+  <rect x="144" y="116" width="22" height="18" rx="3" fill="#9FB8D9"/></svg>

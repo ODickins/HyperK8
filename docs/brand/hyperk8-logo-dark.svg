@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="78 38 380 124" width="760" height="248">
+<title>HyperK8</title>
+  <polygon points="140,46 187,73 187,127 140,154 93,127 93,73" fill="#2B5486" stroke="#2B5486" stroke-width="12" stroke-linejoin="round"/>
+  <rect x="114" y="68" width="22" height="18" rx="3" fill="#14B8A6"/>
+  <rect x="144" y="68" width="22" height="18" rx="3" fill="#FFFFFF"/>
+  <rect x="114" y="92" width="22" height="18" rx="3" fill="#FFFFFF"/>
+  <rect x="144" y="92" width="22" height="18" rx="3" fill="#14B8A6"/>
+  <rect x="114" y="116" width="22" height="18" rx="3" fill="#9FB8D9"/>
+  <rect x="144" y="116" width="22" height="18" rx="3" fill="#9FB8D9"/>  <text x="214" y="119" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="600" fill="#FFFFFF">HyperK8</text>
+</svg>
